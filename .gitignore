@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+queue_log.txt
+figures/
+results/*.jsonl
+results/baselines_*.csv
+data/CPCTitleList.zip
+data/cpc_titles.csv
