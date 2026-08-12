@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Paper figure 1: the evaluation framework, as a three-band schematic.
 
 a: memorization-gradient timeline around the training cutoff,
@@ -153,7 +153,7 @@ def main():
     fig.text(0.02, 0.975, "a", fontsize=13, fontweight="bold")
     fig.text(0.02, 0.645, "b", fontsize=13, fontweight="bold")
     fig.text(0.02, 0.315, "c", fontsize=13, fontweight="bold")
-    fig.savefig(os.path.join(FIG, "fig1_framework.png"), dpi=300,
+    fig.savefig(os.path.join(FIG, "fig1_framework.png"), dpi=600,
                 bbox_inches="tight")
     print("saved fig1_framework.png")
 

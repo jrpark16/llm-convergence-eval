@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Paper figures 2-8 from the analysis outputs.
 
 Design system: Arial, no in-figure titles, panel letters, muted
@@ -61,7 +61,7 @@ def panel(ax, letter, dx=-0.13, dy=1.12):
 
 
 def save(fig, name):
-    fig.savefig(os.path.join(FIG, name), dpi=300, bbox_inches="tight",
+    fig.savefig(os.path.join(FIG, name), dpi=600, bbox_inches="tight",
                 facecolor="white")
     plt.close(fig)
     print("saved", name)
