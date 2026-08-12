@@ -2,7 +2,7 @@
 """Paper figures 2-8 from the analysis outputs.
 
 Design system: Arial, no in-figure titles, panel letters, muted
-palette, top/right spines removed, dashed y-grid, 300 dpi.
+palette, top/right spines removed, dashed y-grid, 600 dpi.
 Inputs: results/matrix_summary.csv, results/baseline_auc.csv,
         results/ollama_*_L2_*.jsonl (fig 7).
 """
